@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mass3/mass3.vcxproj" Id="59e96f99-5854-419c-867d-fcaac5f35c77" />
+</Solution>
